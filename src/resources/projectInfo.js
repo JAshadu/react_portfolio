@@ -2,6 +2,7 @@ import mixedMessagesImg from './mixedMessages_ss.jpeg'
 import calculatorImg from './calculator_ss.png'
 import jammmingImg from './jammming ss copy.png'
 import portfolioImg from './portfolio ss.jpeg'
+import billsReactImg from './bills_react ss.png'
 
 const projectInfo = [
     {
@@ -35,7 +36,7 @@ const projectInfo = [
             github: '',
         },
         description: 'Search for songs from Spotify, and add them to a new playlist in your library.',
-        skills: ['HTML', 'CSS', 'JavaScript', 'APIs', 'React'],
+        skills: ['APIs', 'React'],
     },
     {
         id: 4,
@@ -46,7 +47,18 @@ const projectInfo = [
             github: 'https://github.com/JAshadu/react_portfolio',
         },
         description: 'My portfolio.',
-        skills: ['HTML', 'CSS', 'JavaScript', 'React'],
+        skills: ['React'],
+    },
+    {
+        id: 5,
+        title: 'Bills (not finished)',
+        img: billsReactImg,
+        links: {
+            project: '',
+            github: 'https://github.com/JAshadu/bills_react',
+        },
+        description: 'Personal budgeting app (not finished)',
+        skills: ['APIs', 'React', 'Express.js', 'PostgreSQL'],
     },
 ]
 

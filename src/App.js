@@ -93,11 +93,11 @@ function App() {
               <div className='codecademy'>
                 <h3>Current Course: <a href='https://www.codecademy.com/learn/paths/full-stack-engineer-career-path' target='_blank' rel='noopener noreferrer'>Full-Stack Engineer Codecademy</a></h3>
                 <div className='progress'>
-                  <h4>Progress: <span>60% Complete</span></h4>
+                  <h4>Progress: <span>70% Complete</span></h4>
                   <div className='progress-bar'>
-                    <div id='current-progress'></div>
+                    <div id='current-progress' style={{width: '70%'}}></div>
                   </div>
-                  <em>*Last updated: 20th October 2026</em>
+                  <em>*Last updated: 8th December 2026</em>
                 </div>
               </div>
             </div>
