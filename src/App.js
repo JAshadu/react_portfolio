@@ -87,17 +87,17 @@ function App() {
             <div className='journey'>
               <h2>About Me...</h2>
               <p>I am a self-taught software developer currently going through a career change. I've been a delivery driver for 3+ years, and although I love to drive I always knew this wasn't what I wanted to do career wise. That's when my friend introduced me to coding. I've always been fascinated by technology, so when told that I could learn how to build an app from scratch, my interest was piqued.</p>
-              <p>I have frontend knowledge of HTML, CSS and JavaScript, and I'm currently developing knowledge of backend technologies.</p>
+              <p>I have frontend knowledge of HTML, CSS, JavaScript and React, as well as backend knowledge of Node.js, Express.js, API requests, and PostgreSQL. I've learnt how to connect the two ends using node-postgres, and I am currently learning how to deploy full-stack web apps, whilst gaining an understanding of the security risks that come with it.</p>
             </div>
             <div className='about-course'>
               <div className='codecademy'>
                 <h3>Current Course: <a href='https://www.codecademy.com/learn/paths/full-stack-engineer-career-path' target='_blank' rel='noopener noreferrer'>Full-Stack Engineer Codecademy</a></h3>
                 <div className='progress'>
-                  <h4>Progress: <span>70% Complete</span></h4>
+                  <h4>Progress: <span>75% Complete</span></h4>
                   <div className='progress-bar'>
-                    <div id='current-progress' style={{width: '70%'}}></div>
+                    <div id='current-progress' style={{width: '75%'}}></div>
                   </div>
-                  <em>*Last updated: 8th December 2026</em>
+                  <em>*Last updated: 14th December 2026</em>
                 </div>
               </div>
             </div>
